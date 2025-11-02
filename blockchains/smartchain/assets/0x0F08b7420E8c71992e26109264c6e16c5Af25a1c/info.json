@@ -1,0 +1,24 @@
+{
+    "name": "Real Utility Stable Dollar",
+    "type": "BEP20",
+    "symbol": "RUSD",
+    "decimals": 18,
+    "website": "https://rusdminting.uk/",
+    "description": "RUSD is a decentralized asset-backed stablecoin providing transparency, stability, and real-world utility across DeFi ecosystems.\n",
+    "explorer": "https://bscscan.com/token/0x0F08b7420E8c71992e26109264c6e16c5Af25a1c",
+    "status": "active",
+    "id": "0x0F08b7420E8c71992e26109264c6e16c5Af25a1c",
+    "links": [
+        {
+            "name": "whitepaper",
+            "url": "https://rusdminting.uk/rusd_whitepaper.pdf"
+        },
+        {
+            "name": "facebook",
+            "url": "https://facebook.com/profile.php?id=61582710896887"
+        }
+    ],
+    "tags": [
+        "stablecoin"
+    ]
+}
